@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "NBHD",
+    "slug": "nbhd-harmony",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.nbhd.harmony"
+    },
+    "android": {
+      "package": "com.nbhd.harmony",
+      "adaptiveIcon": {
+        "backgroundColor": "#F8F6F1",
+        "foregroundImage": "./assets/icon.png"
+      },
+      "predictiveBackGestureEnabled": true,
+      "permissions": [
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE",
+        "VIBRATE"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-image",
+      "expo-secure-store"
+    ],
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "dc5be15d-ac92-453f-b007-88b7d569849b"
+      }
+    }
+  }
+}
